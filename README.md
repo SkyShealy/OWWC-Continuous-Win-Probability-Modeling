@@ -40,7 +40,7 @@ Raw broadcast video frames (~2.5 GB) are excluded for size and copyright reasons
 ## Results Snapshots
 
 ### Playoff Predictions (Trained on Group Stage + Group Stage Record)
-(playoff_model.png)
+![Playoff Predictions (Trained on Group Stage + Group Stage Record)](playoff_model.png)
 
 ### Pure Game-State Predictions (Leave-One-Match-Out CV, No Team Strength)
-(all_model.png)
+![Pure Game-State Predictions (Leave-One-Match-Out CV, No Team Strength)](all_model.png)
