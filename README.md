@@ -37,7 +37,7 @@ Raw broadcast video frames (~2.5 GB) are excluded for size and copyright reasons
 | `Gameplay_Labels_2.csv` | 264 manually labeled frames used to train the ResNet-18 gameplay vs. non-gameplay classifier. |
 | `Shorthand_Dictionary.pdf` | Reference table mapping shorthand hero abbreviations used during manual labeling to full hero names. |
 
-## Results Snapshots
+## Results 
 
 ### Playoff Predictions (Trained on Group Stage + Group Stage Record)
 ![Playoff Predictions (Trained on Group Stage + Group Stage Record)](playoff_model.png)
